@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7fafb">
+<meta name="description" content="Hur DosiMate hanterar läkemedelsuppgifter, lokal lagring, behörigheter, delning och radering.">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Integritetspolicy · DosiMate</title>
+<link rel="icon" type="image/png" href="../../assets/favicon.png">
+<link rel="apple-touch-icon" href="../../assets/app-icon.png">
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="alternate" hreflang="sv" href="../../sv/privacy/">
+<link rel="alternate" hreflang="en" href="../../en/privacy/">
+</head>
+<body>
+<a class="skip" href="#content">Hoppa till innehåll</a>
+<header class="site-header"><div class="shell header-inner">
+<a class="brand" href="../../sv/" aria-label="DosiMate"><img class="brand-icon" src="../../assets/app-icon.png" alt="" width="41" height="41"><span>DosiMate</span></a>
+<nav class="main-nav" aria-label="Huvudnavigation">
+<a href="../../sv/">Start</a><a href="../../sv/support/">Support</a><a href="../../sv/privacy/" aria-current="page">Integritet</a><a href="../../sv/data/">Dina data</a>
+</nav>
+<div class="lang-switch" aria-label="Language / Språk"><a href="../../sv/privacy/" lang="sv" aria-current="true">SV</a><a href="../../en/privacy/" lang="en">EN</a></div>
+</div></header>
+<main id="content" class="shell main"><div class="article-wrap"><article class="article"><span class="eyebrow">Integritet &amp; säkerhet</span><h1>Integritetspolicy</h1><p class="lead">Hur DosiMate hanterar läkemedelsuppgifter, lokal lagring, behörigheter, delning och radering.</p><div class="article-note">Senast uppdaterad: 16 november 2026</div>
+<div class="notice"><strong>Sammanfattning:</strong> DosiMate kräver inget konto, lagrar läkemedelsinformation på enheterna och innehåller ingen egen annons-, analys- eller spårningstjänst. Uppgifter från appen skickas inte till utvecklarens server.</div>
+<h2 id="responsible">1. Ansvarig och omfattning</h2><p>Utvecklare och ansvarig för DosiMate: <strong>Jonas Hedberg</strong>. Policyn beskriver hur iPhone-appen, dess widget och den parade Apple Watch-appen behandlar information. Webbplatsen och GitHub-supporten beskrivs separat nedan.</p><p>Frågor om integritet hanteras via <a href="../support/">supportsidan</a> och repositoryt DosiMate på GitHub. Publicera aldrig privata hälsouppgifter i öppna GitHub-ärenden.</p>
+<h2 id="information">2. Vilka uppgifter behandlas?</h2><p>Du kan själv registrera läkemedelsnamn, styrka och mängd, doseringsscheman, påminnelser, intag, doshistorik, lagerändringar, recept, förskrivar- och apoteksinformation, anteckningar, läkemedelsfotografier samt platser för frivilliga varningar. Uppgifterna kan utgöra känsliga hälsouppgifter.</p><p>DosiMate använder uppgifterna för att visa din planering, registrera och sammanställa dina egna uppgifter, göra ungefärliga lagerberäkningar och schemalägga lokala påminnelser. Ingen inloggning eller DosiMate-användarprofil krävs.</p>
+<h2 id="storage">3. Lagring, synkronisering och mottagare</h2><p>Primära data lagras lokalt på din iPhone med Apples SwiftData. En begränsad mängd data överförs via Apples WatchConnectivity till din parade Apple Watch och lagras där för klockans funktioner. Appens widget kan läsa en lokal, skyddad fil inom enhetens App Group.</p><p>Den granskade appversionen har ingen DosiMate-server, CloudKit-synk, tredjepartsanalys, annonsering eller inbyggd spårning. Utvecklaren får inte automatiskt tillgång till dina registrerade läkemedels- eller hälsouppgifter. Enhetsdata och appgruppsfiler är avsedda att undantas från nya systembackuper; äldre säkerhetskopior kan ändå innehålla uppgifter som behöver hanteras i dina backupinställningar.</p><p>Valda Apple-systemtjänster, såsom HealthKit, Core Location, Kartor och WatchConnectivity, har sina egna tekniska behandlingar. Externa webbplatser som du själv öppnar (till exempel FASS) följer sina egna integritetspolicyer.</p>
+<h2 id="permissions">4. Frivilliga behörigheter</h2>
+<ul><li><strong>Notiser:</strong> lokala påminnelser om doser, recept och lagerstatus. Du styr notistillståndet i systeminställningarna.</li><li><strong>Plats:</strong> du kan ange ett område att bevaka när du lämnar en plats. Valda platser lagras lokalt; ingen löpande positionshistorik sparas av appen och platsdata skickas inte till DosiMates utvecklare. Adressökning och kartfunktioner hanteras via Apples karttjänster.</li><li><strong>Kamera och bilder:</strong> du kan välja eller ta fotografier av läkemedel och lagra dem lokalt i appen. Appen får inte generell åtkomst till ditt fotobibliotek genom PhotosPicker.</li><li><strong>Apple Hälsa:</strong> med ditt uttryckliga godkännande kan appen läsa och förhandsvisa valda läkemedelsuppgifter. DosiMate ändrar inte data i Hälsa och importerar inte automatiskt doseringsscheman.</li><li><strong>Face ID, Touch ID eller kod:</strong> valfria extra lås för utvalda avsnitt, kontrollerade av operativsystemet. Appen får inte dina biometriska data.</li></ul>
+<h2 id="sharing">5. Delning och tredjepartstjänster</h2><p>DosiMate delar inte automatiskt dina läkemedelsuppgifter med vårdgivare, anhöriga, marknadsförare eller utvecklaren. Om du själv exporterar en CSV-fil, använder delningsbladet, öppnar en extern webbplats eller genomför ett samtal bestämmer du över den åtgärden och mottagarens tjänst kan behandla informationen enligt sin egen policy.</p><p>Inga tredjeparts-SDK:er för reklam, spårning eller analytik ingår i den granskade koden. Om detta ändras ska policyn och App Store Connect-informationen uppdateras innan ändringen lanseras.</p>
+<h2 id="retention">6. Lagringstid och radering</h2><p>Uppgifterna finns kvar lokalt tills du raderar dem. Du kan ta bort enskilda läkemedel, planer, recept och fotografier i appen. <strong>Viktig begränsning:</strong> doshistoriken behålls när ett läkemedel tas bort. För att radera all appdata behöver du avinstallera DosiMate från <strong>både iPhone och Apple Watch</strong>. Exporterade filer och eventuella äldre säkerhetskopior måste tas bort separat av dig. Se <a href="../data/">Dina data och radering</a>.</p>
+<h2 id="choices">7. Dina val och rättigheter</h2><p>Du kan avstå från frivilliga behörigheter, återkalla åtkomst till Apple Hälsa i Hälsa- eller systeminställningarna och stänga av notiser och platsbehörighet i iOS. Du kan ändra eller ta bort sådant som appen ger dig möjlighet att redigera. Eftersom utvecklaren inte har en kopia av den lokala databasen kan utvecklaren inte läsa, korrigera eller radera den på distans. Du kan ta ut doshistorik som CSV.</p><p>Om du har frågor om dina personuppgifter, kontakta oss via <a href="../support/">DosiMates supportkanal</a> utan att lägga ut känsliga data offentligt.</p>
+<h2 id="website">8. Webbplatsen och supportärenden</h2><p>Den här webbplatsen är en statisk GitHub Pages-webbplats utan egna cookies, formulär, analysverktyg eller marknadsföringsspårning. GitHub som värd kan behandla teknisk anslutningsinformation, exempelvis IP-adresser och loggar, enligt <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHubs integritetspolicy</a>. När du använder GitHub Issues kan ditt kontonamn, ärendetext och andra uppgifter bli offentliga enligt GitHubs inställningar. Dela inte hälsouppgifter där.</p>
+<h2 id="children">9. Barn</h2><p>DosiMate är inte särskilt avsedd för barn. Vid användning som berör barn eller personer som behöver stöd bör en ansvarig vuxen eller vårdpersonal medverka där det är lämpligt.</p>
+<h2 id="changes">10. Ändringar</h2><p>Denna policy kan ändras när appen, dess tjänster eller rättsliga krav förändras. Aktuellt uppdateringsdatum visas överst. Läs policyn igen vid en större uppdatering av appen.</p>
+</article><aside class="toc" aria-label="På den här sidan"><div class="toc-title">På den här sidan</div><a href="#responsible">Ansvar och omfattning</a><a href="#information">Uppgifter</a><a href="#storage">Lagring och synk</a><a href="#permissions">Behörigheter</a><a href="#sharing">Delning</a><a href="#retention">Radering</a><a href="#choices">Dina val</a><a href="#website">Webbplatsen</a><a href="#changes">Ändringar</a></aside></div></main>
+<footer class="site-footer"><div class="shell">
+<div class="footer-top">
+<div><a class="footer-brand" href="../../sv/"><img src="../../assets/app-icon.png" alt="" width="36" height="36"> DosiMate</a><p>Ett hjälpmedel för att organisera medicinering, påminnelser och registreringar. Inte medicinsk rådgivning.</p></div>
+<div><div class="footer-head">DosiMate</div><div class="footer-links"><a href="../../sv/">Start</a><a href="../../sv/support/">Support</a><a href="#" data-github-repository rel="noopener noreferrer" target="_blank">GitHub: DosiMate</a></div></div>
+<div><div class="footer-head">Information</div><div class="footer-links"><a href="../../sv/privacy/">Integritet</a><a href="../../sv/data/">Dina data</a><a href="../../sv/terms/">Användarvillkor</a><a href="../../sv/accessibility/">Tillgänglighet</a></div></div>
+</div>
+<div class="footer-bottom"><span>© 2026 Jonas Hedberg. Alla rättigheter förbehållna.</span><span>Webbplats på svenska och engelska.</span></div>
+</div></footer>
+<script src="../../assets/site.js" defer></script>
+</body></html>
