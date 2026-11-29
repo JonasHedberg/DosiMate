@@ -1,66 +1,64 @@
-# DosiMate — GitHub Pages /docs
+# DosiMate – GitHub Pages
 
-Uppdaterad **28 november 2026**, utifrån **DosiMate-iOS-main.zip** som användaren bifogade (Swift-koden i `DosiMateApp/` med inbyggd `HelpView.swift`).
+Färdiga statiska webbfiler på svenska och engelska. Ingen byggprocess, serverkod, kakbanner, inloggning eller tredjeparts-JavaScript behövs. Copyright © 2026 Jonas Hedberg. Ingen direkt e-postadress publiceras.
 
-## Publicera
+## Publicera i rätt repository
 
-1. Packa upp arkivet, kopiera den kompletta `docs/` till roten av repositoryt `jonashedberg/DosiMate` och checka in filerna.
-2. Under GitHub → **Settings → Pages** välj `Deploy from a branch`, branchen `main` och `/docs` som publiceringskälla. Om ett befintligt GitHub Actions-flöde används, säkerställ att det publicerar samma katalog.
-3. Kontrollera offentligt (utan inloggning) att startsida, policy, support och hjälpcenter laddas. Ställ in att GitHub Issues är aktiverat under **Settings → General → Features → Issues**.
-4. Uppdatera App Store Connect och verifiera publicerade länkar efter deployment. Ingen automatisk publicering till GitHub görs av detta ZIP.
+1. Packa upp `DosiMate-docs.zip`. Kopiera hela mappen `docs` till roten i **JonasHedberg/DosiMate**. Behåll befintliga filer i repositoryn utanför den mappen.
+2. Commit och push till den branch som ska publiceras, normalt `main`.
+3. Öppna **Settings → Pages → Build and deployment → Deploy from a branch**. Välj rätt branch och **/docs**, därefter Save.
+4. Vänta tills GitHubs Pages-jobb lyckats. Öppna adresserna nedan i ett privat webbläsarfönster. Kontrollera båda språk, bilder, mobilläge och GitHub-knappen för nytt ärende.
+5. Behåll **Issues** aktiverat i repositoryn och bevaka inkommande ärenden. Kontrollera att en annan användare faktiskt kan skapa ett ärende.
 
-## Offentliga URL:er
+Projektet där detta paket skapades har Git-remote `JonasHedberg/DosiMate-iOS`. Paketet är avsiktligt konfigurerat för **DosiMate** enligt beställningen. Inget har pushats eller publicerats av detta arbete. Byter du repository måste canonical-, sitemap-, 404- och supportadresser anpassas i generatorn.
+
+## URL:er att fylla i App Store Connect efter publicering
 
 | Fält | Svenska | Engelska |
-|---|---|---|
-| Startsida | https://jonashedberg.github.io/DosiMate/sv/ | https://jonashedberg.github.io/DosiMate/en/ |
+| --- | --- | --- |
+| Marketing URL (frivilligt) | https://jonashedberg.github.io/DosiMate/sv/ | https://jonashedberg.github.io/DosiMate/en/ |
 | Support URL | https://jonashedberg.github.io/DosiMate/sv/support/ | https://jonashedberg.github.io/DosiMate/en/support/ |
 | Privacy Policy URL | https://jonashedberg.github.io/DosiMate/sv/privacy/ | https://jonashedberg.github.io/DosiMate/en/privacy/ |
-| Hjälp | https://jonashedberg.github.io/DosiMate/sv/help/ | https://jonashedberg.github.io/DosiMate/en/help/ |
-| Data och radering | https://jonashedberg.github.io/DosiMate/sv/data/ | https://jonashedberg.github.io/DosiMate/en/data/ |
+| Privacy Choices URL (frivilligt) | https://jonashedberg.github.io/DosiMate/sv/choices/ | https://jonashedberg.github.io/DosiMate/en/choices/ |
 | Användningsvillkor | https://jonashedberg.github.io/DosiMate/sv/terms/ | https://jonashedberg.github.io/DosiMate/en/terms/ |
-| Tillgänglighet | https://jonashedberg.github.io/DosiMate/sv/accessibility/ | https://jonashedberg.github.io/DosiMate/en/accessibility/ |
+| Hjälp | https://jonashedberg.github.io/DosiMate/sv/help/ | https://jonashedberg.github.io/DosiMate/en/help/ |
 
-Befintligt Swift `AppInfo` i `DosiMateApp/Views/PrivacyInfoView.swift` använder redan de två svenska URL:erna ovan. Du behöver **inte** byta dem om webbplatsen publiceras på exakt adress.
+Copyrightfält: **2026 Jonas Hedberg** (Apple lägger till copyrightsymbolen).
 
-## Hjälpcenter
+## Vad Apple kräver – kontrollerat 2026-11-29
 
-- **13 fullständiga artiklar, 96 hjälpämnen**, en sida per ämnesgrupp på svenska respektive engelska.
-- Svenska hjälpartiklar återger **samtliga avsnitts texter** som extraherats från inbyggda `HelpView.swift` i denna upplaga.
-- Engelska hjälpartiklar har manuellt utarbetat innehåll för samma 96 ämnen. De är en engelsk dokumentation, **inte ett påstående om att den granskade appen har engelskt gränssnitt**.
-- Hjälpindex har lokal textsökning utan nätverksanrop, cookies eller användarkonto. Artiklarna har innehållsförteckning, relaterade länkar och utvalda verkliga appbilder.
-- Appbilderna kommer från `Screenshots/AppStore/`, är optimerade WEBP med fiktiva exempeldata. Ikonen kommer från `DosiMateApp/Assets.xcassets/AppIcon.appiconset/Light.png`; mörk och tonad ikon finns med som resurser.
-- **Om appen ändras på nytt:** synka hjälpartiklarna mot `HelpView.swift` och uppdatera skärmbilderna. Skärmbildarnas widgetstatus och klockdata behöver särskilt kontrolleras.
+Detta paket täcker webbplatsens innehåll. Det är ingen garanti för godkännande eller för att alla kontokrav och lokala lagkrav är uppfyllda.
 
-## Integritet och aktuella funktioner
+| Krav | Leverans / kvarstående |
+| --- | --- |
+| Offentlig integritetspolicy | Båda språk finns. Beskriver uppgifter, ändamål, behörigheter, lagring, radering, tredjepart och kontakt. Publicera och verifiera URL. Policylänken måste även vara lätt åtkomlig i appen. |
+| Support med faktisk kontaktinformation | Supportsidor och verklig länk till DosiMate Issues finns. **Inte fullt verifierat uppfyllt:** Apple beskriver verklig kontaktinformation, t.ex. juridisk adress, e-post eller telefon. Endast GitHub-ärenden kan därför inte förklaras tillräckligt. Ingen direkt e-post visas enligt beställningen. Utgivaren behöver lösa detta före inskickning, t.ex. med en verklig tillåten kontaktuppgift eller bekräftelse från Apple. Inga adress- eller telefonuppgifter har hittats på eller fabricerats. |
+| App Privacy i App Store Connect | Måste fyllas i separat för hela releasebygget inklusive Watch och eventuella SDK:er. Nuvarande kod/manifest anger ingen spårning eller utvecklarinsamling. Lokalt behandlade hälsouppgifter är fortfarande känsliga. Kontrollera den exakta binären före svar. Webbplatsens GitHub-loggning och offentliga support beskrivs separat i policyn. |
+| App Review-kontakt | Riktigt namn, fungerande e-post och telefon ska anges privat i App Store Connect. Webbplatsen ersätter inte dessa fält. |
+| EU DSA | Fastställ verklig handlarstatus. Handlare behöver ge Apple adress, telefon och e-post som visas på produktsidan. En e-postfri webbplats undanröjer inte detta. Status kan inte väljas enbart för att undvika kontaktpublicering. |
+| Licens och villkor | Appens användningsanvisningar finns på båda språk och Apples Standard EULA är länkad. Detta är inte en ny särskild EULA eller abonnemangspolicy; appen har inga sådana abonnemang i granskad kod. |
+| Hälsa/medicinsk information | Texten ger inga dosråd eller påståenden om medicinska godkännanden. Utgivaren måste ändå avgöra medicinteknisk klassificering, rätt utvecklarkontotyp och regionala krav. Se särskilt 1.4 och 5.1.1(ix); en webbplats kan inte lösa dessa utgivarfrågor. |
+| Övrig appinlämning | Åldersformulär, tillgänglighet, pris, avtal, export compliance, signerat releasebygge, verkliga enhetstester och korrekta App Store-bilder hanteras separat. Webbens hjälpbilder är inte utlovade som godkända App Store-format. |
 
-Lokala SwiftData-uppgifter, valfri läsbaserad import från Apple Hälsa, geofencing som sker på iPhone, WatchConnectivity, biometrisk låsning, läkemedelsfoton, receptdokument, doshistorikens spartid, CSV-export och användningsvillkor återspeglas på sidorna. Watch-appen kan registrera doser offline först efter initial synk; platsbevakning på klockan marknadsförs **inte**. Ingen anhörigfunktion, automatisk receptbeställning eller medicinsk dosrådgivning marknadsförs.
+### Primärkällor
 
-**Obs:** Nya backups undantar appens data enligt projektet; äldre säkerhetskopior kan innehålla kopior. CSV-exporten kan inte importeras för återställning. Import från Hälsa är en lokal engångskopia, inte live-synk.
+- [Apple: Platform version information – Support URL, Marketing URL och App Review Information](https://developer.apple.com/help/app-store-connect/reference/app-information/platform-version-information/)
+- [Apple: Manage app privacy – obligatorisk policy, valfri Privacy Choices, lokalisering och deklaration](https://developer.apple.com/help/app-store-connect/manage-app-information/manage-app-privacy/)
+- [Apple: App Review Guidelines – 1.4, 1.5, 5.1.1 och 5.1.3](https://developer.apple.com/app-store/review/guidelines/)
+- [Apple: EU Digital Services Act trader requirements](https://developer.apple.com/help/app-store-connect/manage-compliance-information/manage-european-union-digital-services-act-trader-requirements/)
+- [GitHub: Privacy statement – värdtjänst och ärenden](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
+- [GitHub: Publicera från branch och /docs](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 
-## Apple App Store Connect — att verifiera före release
+## Hjälp och bilder
 
-1. `Privacy Policy URL` krävs för iOS och ska peka till en offentligt läsbar integritetssida. App Privacy-deklarationen ska kontrolleras mot det signerade releasebygget och alla SDK:er. Projektets privacy-manifests anger ingen insamling/spårning och UserDefaults CA92.1.
-2. `Support URL` ska vara offentlig och ge faktisk supportkontakt. Apple anger att den ska leda till reella kontaktuppgifter (t.ex. e-post, telefon eller postadress) där lokal lag kräver det. **Användarens krav är ingen publicerad direkt e-postadress:** denna version länkar endast till GitHub Issues. **Det är inte säkert att detta ensamt uppfyller Apples kontaktkrav.** Om Apple kräver postadress/telefon eller annan privat kontakt måste verkliga uppgifter tillhandahållas; påhittade uppgifter får inte användas.
-3. Verkliga kontaktuppgifter måste även lämnas i eventuella privata App Review-formulär. GitHub Issues kan kräva konto och måste aktiveras i repositoryt. Be aldrig användare att lägga ut hälsodata i offentliga ärenden.
-4. EU DSA-handlarstatus hanteras i App Store Connect. Vid trader-status kan verifierade kontaktuppgifter behöva visas av Apple på App Store, oavsett vad webbplatsen visar.
-5. Apple kan begära regional deklaration om reglerad medicinteknisk produkt och bedömning av utvecklarkonto/juridisk person. Ingen sådan klassificering eller granskning bevisas av denna hemsida.
-6. Appens granskade produktionsspråk är **svenska**. Den engelska webbplatsen är dokumentation; publicera inte engelskt stöd i appbeskrivningen innan det faktiskt skickas i app-bundlen.
-7. Fysiska enhetstester och distributionssignering krävs separat. Webbsidans länkkontroll verifierar inte att appen eller GitHub Pages är driftsatt.
+13 hjälpavsnitt per språk: kom igång, Idag, läkemedel, påminnelser, platser, mängd, recept, historik/export, Hälsa, Watch/widgetar, inställningar, symboler och felsökning. Alla artiklar finns som vanlig HTML även utan JavaScript. Sökning filtrerar lokalt i webbläsaren. Varje bild går att öppna i originalstorlek. Separat galleri visar samtliga 30 bilder.
 
-## Officiella referenser (kontrollerade 2026-11-28)
+16 nya faktiska simulatorbilder togs 2026-11-29 och kompletteras med 14 dokumenterade äldre simulatorbilder från appens hjälpassets. Inga bilder har skapats med AI. Läs [bildmanifestet](assets/screenshots/PROVENANCE.md) för enhet, datum och begränsningar. Bilderna visar fiktiva uppgifter och svenskt gränssnitt. Klockans synkvarning är en verklig demostatus, inte ett löfte om aktuell information. Engelska webbtexter förklarar också svenska bilder. Appens ofullständiga engelska lokalisering ändrades inte.
 
-- Privacy Policy URL: https://developer.apple.com/help/app-store-connect/manage-app-information/manage-app-privacy
-- Support URL/kontaktinformation: https://developer.apple.com/help/app-store-connect/reference/app-information/platform-version-information/
-- App Review: https://developer.apple.com/app-store/review/guidelines/
-- App Privacy: https://developer.apple.com/app-store/app-privacy-details/
-- HealthKit privacy: https://developer.apple.com/documentation/healthkit/protecting-user-privacy
-- EU DSA: https://developer.apple.com/help/app-store-connect/manage-compliance-information/manage-european-union-digital-services-act-trader-requirements/
-- Medical device status: https://developer.apple.com/help/app-store-connect/manage-app-information/declare-regulated-medical-device-status
-- GitHub Pages: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+Nya bilder från Xcodes enhetsverktyg är 402×874 för telefon och 208×248 för klocka. Äldre iPhone-hjälpbilder har högre upplösning. Dessa är webbhjälpsbilder; ta separata native-resolution App Store-bilder för butikens bildfält.
 
-## Integritet för webbplatsen
+## Underhåll
 
-Allt laddas lokalt från GitHub Pages. JavaScript används enbart för sökningen i hjälpkatalogen och skickar ingen söktext till servern. Inga externa fonts, script-bibliotek, cookies, analytics eller spårningspixlar. GitHub som host har egna loggar och policyer. Externa länkar öppnas bara efter användarens val.
+Webbplatsen kräver bara `docs`. I arbetsprojektet finns generator och redigerbart innehåll under `Website/`. Kör `python3 Website/build_site.py`, sedan `python3 Website/validate_site.py` efter ändringar. Vid appändringar: uppdatera båda språken, byt berörda simulatorbilder, ändra datum och granska policyn mot verklig implementation. Kör generatorn före ny paketering.
 
-© 2026 Jonas Hedberg. Alla rättigheter förbehållna.
+Statiska länkar, språkpar, bildreferenser och sitemap kontrollerades maskinellt. Simulatorbilder har granskats. Full visuell kontroll av webbplatsen i en riktig webbläsare återstår eftersom något webbläsarverktyg inte finns i denna miljö. Efter publicering måste live-adresser och ärendeflöde provas.
