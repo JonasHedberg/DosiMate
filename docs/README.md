@@ -1,44 +1,39 @@
-# DosiMate – webbplats (GitHub Pages)
+# RPN 116C — website
 
-Tvåspråkig (svenska/engelska), helt statisk webbplats utan ramverk, kakor, analys eller externa anrop.
+Website for **RPN 116C**, scientific (11C) and programmer (16C) RPN calculators for Apple Watch.
 
-## Publicera
+Live at **https://jonashedberg.github.io/RPN116C/**
 
-1. Kopiera mappen `docs/` till roten av repot **JonasHedberg/DosiMate** (behåll övrigt innehåll).
-2. Kopiera filerna i `Website/github-issue-templates/` till `.github/ISSUE_TEMPLATE/` i samma repo (valfritt men rekommenderat – ger strukturerade ärenden).
-3. Commit och push. Öppna **Settings → Pages → Deploy from a branch → main → /docs**.
-4. Kontrollera att **Issues** är aktiverat i repot (Settings → Features).
-5. Öppna `https://jonashedberg.github.io/DosiMate/` och testa båda språken samt "Skapa felrapport" i en privat flik.
+| Page | URL |
+|---|---|
+| Home | `/` (`index.html`) |
+| Help & user guide | `/help.html` |
+| Support | `/support.html` |
+| Privacy policy | `/privacy.html` |
 
-## Sidor (per språk: `/sv/` och `/en/`)
+## Publishing on GitHub Pages
 
-| Sida | Sökväg |
-| --- | --- |
-| Startsida | `/` |
-| Hjälp (13 artiklar, sök) | `/help/` |
-| Support (GitHub Issues med förifyllda mallar) | `/support/` |
-| Integritetspolicy | `/privacy/` |
-| Dina data och val | `/choices/` |
-| Användningsvillkor | `/terms/` |
+1. Create a **public** repository named `RPN116C` under the `JonasHedberg` account.
+2. Copy all files from this folder (including the hidden `.nojekyll` and `.github/` folder) to the root of the repository and push to `main`.
+3. In the repository, go to **Settings → Pages**, choose **Deploy from a branch**, branch `main`, folder `/ (root)`, and save.
+4. Make sure **Issues** are enabled (**Settings → General → Features → Issues**). The issue forms in `.github/ISSUE_TEMPLATE/` power the Support page buttons.
+5. Optional: create the labels `bug`, `question` and `enhancement` (GitHub creates them by default in new repositories).
 
-URL:er för App Store Connect: Support `…/sv/support/`, Privacy `…/sv/privacy/`, Marketing `…/sv/` (motsvarande `en`).
+The site is fully static: no build step, no cookies, no analytics and no third-party requests. Images are PNG. The screenshots in `assets/img/screens/` are real 422×514 captures from the Apple Watch Ultra 4 (49 mm) simulator.
 
-## När appen finns i App Store
+## Structure
 
-Sök efter `store_badge` i `build_site.py` och byt `<span class="store-badge">` mot en länk (`<a href="https://apps.apple.com/…">`) – och ta bort `cursor:not-allowed` i `site.css`. Uppdatera även `cta_soon` i `home_content.py`. Kör sedan bygget.
+```
+index.html, help.html, support.html, privacy.html, 404.html
+assets/css/style.css     design system
+assets/img/screens/      real Apple Watch simulator screenshots
+assets/js/main.js        navigation, scroll reveal, gallery, RPN demo, TOC highlight
+assets/img/              icons, favicon, App Store badge, social card (og-image.png)
+.github/ISSUE_TEMPLATE/  bug report, question and feature request forms
+```
 
-## Ändra innehåll
+The "Download on the App Store" badge is Apple's official artwork and must be used according to Apple's [marketing guidelines](https://developer.apple.com/app-store/marketing/guidelines/).
 
-* Texter på startsidan och supportsidan: `home_content.py` (båda språken).
-* Hjälpartiklar: `help-sv.json`, `help-en.json`. Juridiska texter: `policies.json`.
-* Design: `site.css`. Bilder: `img/` (kopieras till `docs/assets`).
-* `python3 Website/build_site.py` bygger om `docs/`, `python3 Website/validate_site.py` kontrollerar länkar, bilder och språkpar.
+---
 
-## Skärmdumpar
-
-Alla bilder är riktiga skärmdumpar från appen i iOS-simulatorn (iPhone 18 Pro Max, iOS 27.2) med fiktiva demodata, tagna på svenska och engelska. Demodata väljer språk efter simulatorns språk (DEBUG-läge, `--screenshot-data`). Ta nya bilder vid större UI-ändringar och lägg dem i `img/` som `sv-<namn>.jpg` / `en-<namn>.jpg` (690 × 1500).
-
-## Obs
-
-* Webbplatsens integritetspolicy uppdaterades så att avsnittet om säkerhetskopior stämmer med appens egen text (databasen ingår i användarens iCloud-/datorsäkerhetskopia).
-* Apple kräver verklig kontaktinformation för support/App Review; endast GitHub Issues räcker eventuellt inte. Se utgivarens checklista i `AppStore/Metadata/submission-checklist.md`.
+© 2026 Jonas Hedberg. All rights reserved. RPN 116C is not affiliated with or endorsed by HP Inc. HP, HP-11C and HP-16C are trademarks of their respective owners.
