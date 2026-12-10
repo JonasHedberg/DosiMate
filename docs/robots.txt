@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://jonashedberg.github.io/RPN116C/sitemap.xml
+Sitemap: https://jonashedberg.github.io/DosiMate/sitemap.xml

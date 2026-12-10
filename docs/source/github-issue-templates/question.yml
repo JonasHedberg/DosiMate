@@ -1,0 +1,14 @@
+name: Fråga / Question
+description: Hur fungerar något? / How does something work?
+labels: [question]
+body:
+  - type: markdown
+    attributes:
+      value: "**Skriv inga hälsouppgifter. / Do not include health details.**"
+  - type: textarea
+    id: question
+    attributes: {label: Din fråga / Your question}
+    validations: {required: true}
+  - type: textarea
+    id: tried
+    attributes: {label: Vad har du redan provat? / What have you tried?}

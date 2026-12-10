@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Hjälp / Help guide
+    url: https://jonashedberg.github.io/DosiMate/
+    about: Read the help guide before opening an issue. / Läs hjälpguiden innan du skapar ett ärende.
